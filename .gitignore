@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+ENV/
+.pytest_cache/
+
+# Data & Databases
+data/*.db
+data/*.sqlite
+data/*.sqlite3
+data/*.csv
+data/*.json
+data/models/
+
+# Logs & OS
+*.log
+.DS_Store
+Thumbs.db
+
+# Streamlit
+.streamlit/secrets.toml
+
+# Archives & Builds
+*.zip
+dist/
